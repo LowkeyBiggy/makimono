@@ -13,9 +13,9 @@ AniList-powered discovery, multi-source recommendations, a personalized For You 
 comments, and one-shot bulk tracking.
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](./LICENSE)
-[![Latest release](https://img.shields.io/github/v/release/Tsuji-Hub/makimono?label=release&color=0d6efd)](https://github.com/Tsuji-Hub/makimono/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Tsuji-Hub/makimono/total?label=downloads)](https://github.com/Tsuji-Hub/makimono/releases)
-[![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](https://github.com/Tsuji-Hub/makimono/releases)
+[![Latest release](https://img.shields.io/github/v/release/LowkeyBiggy/makimono?label=release&color=0d6efd)](https://github.com/LowkeyBiggy/makimono/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/LowkeyBiggy/makimono/total?label=downloads)](https://github.com/LowkeyBiggy/makimono/releases)
+[![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](https://github.com/LowkeyBiggy/makimono/releases)
 
 </div>
 
@@ -48,7 +48,7 @@ comments, and one-shot bulk tracking.
 
 ## Install
 
-1. Download the latest `app-universal-release.apk` from the [**Releases**](https://github.com/Tsuji-Hub/makimono/releases/latest) page.
+1. Download the latest `app-universal-release.apk` from the [**Releases**](https://github.com/LowkeyBiggy/makimono/releases/latest) page.
 2. Open it on your Android device and allow install. Play Protect may run a quick scan on install; that is normal for a sideloaded app.
 3. Makimono installs as its **own app, next to Mihon**. It does not touch or replace your Mihon.
 
@@ -71,12 +71,13 @@ Your library, reading progress, categories, and tracking all come with you.
 
 ## Highlights
 
-- **Webtoon auto-scroll** with adjustable speed, a floating controller, two-finger tap, and volume-key speed control.
+- **Webtoon auto-scroll extras** on top of Mihon's auto scroll: **Smart auto-scroll** that speeds through the empty gaps between panels, two-finger tap to start or stop, volume-key speed, and a pause whenever you touch the page.
 - **Similar titles**: multi-source recommendations from AniList, MyAnimeList, MangaUpdates, MangaDex, and Comick, merged into one list that floats up the titles several sources agree on — with rich filters, an in-place preview, and "load more" to keep going.
 - **Discover**: browse by tag combinations (include *and* exclude), now across AniList **and MangaBaka's much larger tag list**, so niche mixes like *System + Murim* manhwa find results; related tags are grouped into one chip. Long-press any card for a preview with **Comments and Reviews**.
 - **Keeps working when AniList is down**: Discover, Similar and For You switch to Comick and MangaBaka on their own, with one quiet note, and switch back when AniList returns.
 - **For You**: a personalized feed built from your library's taste, led by **Best matches** for everything on your AniList ("Because you read …"), with a weekly rotation that reopens instantly.
 - **Drop rate**: see how many readers dropped a title before you start it, on the series page and in previews; with your own drops server, also roughly where they quit (your chapter marked) and a small "▼3%" chip on cards.
+- **"Gone quiet" tags**: ongoing series that haven't had a chapter in a while say so on the cover ("> 3 MO", "> 6 MO", "> 1 YR", or "LATE" when overdue for their usual pace).
 - **Reader comments**: read the discussion for a title from WEBTOON, Comick, and MangaDex, with a tab per source and a chapter picker to jump anywhere.
 - **Series progress in the reader**: the chapter label shows how far through a series you are — "Ch. 78 / 321" at a glance, without leaving the page.
 - **Bulk AniList tracking**: link your entire library (or a category) in one pass instead of one title at a time.
@@ -90,10 +91,9 @@ Your library, reading progress, categories, and tracking all come with you.
 ## Screenshots
 
 <div align="center">
-<img src=".github/screenshots/auto-scroll.png" width="24%" alt="Webtoon auto-scroll controller"/>
-<img src=".github/screenshots/similar-titles.png" width="24%" alt="Similar titles results"/>
-<img src=".github/screenshots/similar-preview.png" width="24%" alt="Long-press title preview"/>
-<img src=".github/screenshots/bulk-track.png" width="24%" alt="Bulk AniList tracking"/>
+<img src=".github/screenshots/similar-titles.png" width="32%" alt="Similar titles results"/>
+<img src=".github/screenshots/similar-preview.png" width="32%" alt="Long-press title preview"/>
+<img src=".github/screenshots/bulk-track.png" width="32%" alt="Bulk AniList tracking"/>
 </div>
 
 ---
@@ -102,30 +102,25 @@ Your library, reading progress, categories, and tracking all come with you.
 
 ### Webtoon auto-scroll
 
-**What it is.** Hands-free reading for long-strip / webtoon series. The page scrolls itself at a
-speed you control, pauses the moment you touch, and rolls straight through chapter breaks.
+**What it is.** Hands-free reading for long-strip / webtoon series. Makimono builds on Mihon's own auto
+scroll (a screen every few seconds, set from the reader menu) and adds what makes it comfortable for webtoons.
 
 **How to use it**
 
-- **Start or stop** it any of three ways:
-  - The auto-scroll button in the reader's bottom toolbar (tap once to bring the menu up).
-  - A **two-finger tap** anywhere on the page (enable it in settings first).
-  - The floating bubble: tap to play or pause.
-- **Set the speed (1 to 15, default 3):**
-  - **Volume buttons** while it is scrolling: Up = faster, Down = slower.
-  - The floating controller's minus and plus buttons.
-  - A "Speed N" readout flashes on screen when it changes.
-- **The floating controller** starts as a small bubble. Tap it to play/pause, **long-press to expand**
-  the full controls, and **drag it anywhere** (it remembers the spot). Adjust its opacity or hide it
-  entirely in settings.
-- **Pausing is automatic.** Touch and hold, or scroll by hand, and it pauses while you do, then
-  **resumes on its own about a second after you let go**. Quick taps still work as normal page taps.
-- **Boundaries are handled.** It pauses briefly at the end of a chapter then continues into the next,
-  and stops on its own at the end of the series.
+- **Turn on the reader menu buttons** in **Settings > Reader > Auto scroll**, then start it from the reader
+  menu. The menu's plus and minus buttons set the speed in seconds a screen.
+- **Two-finger tap** anywhere on the page to start or stop it, no menu needed.
+- **Volume buttons** change the speed while it scrolls: Up = faster, Down = slower.
+- **Pausing is automatic.** Touch and hold, or scroll by hand, and it pauses while you do, then **resumes on its
+  own about a second after you let go**. Quick taps still work as normal page taps, and tapping to open the menu
+  pauses it until you close the menu.
+- **Smart auto-scroll** speeds up through the empty white between panels and eases back for the next one
+  (Subtle, Normal or Aggressive). It needs the standard reader, so it is off while the high quality renderer is on.
+- **Boundaries are handled.** It pauses briefly at the end of a chapter then continues into the next, and stops
+  on its own at the end of the series.
 
-*Settings live in the reader settings under the webtoon (long-strip) section: Auto-scroll, Auto-scroll
-speed, On-screen controls, On-screen controls opacity, Two-finger tap to start or stop, Volume keys
-adjust speed.*
+*Settings live in the reader settings under the long-strip section: Smart auto scroll and its strength,
+Two-finger tap to start or stop, Volume keys change the speed.*
 
 ### Similar titles (multi-source recommendations)
 
@@ -202,6 +197,11 @@ hidden past your chapter so nothing gets spoiled.
 - Open any manga: the **Readers** card sits under the description. Tap it to expand the chart.
 - Long-press a card in Discover, For You or Similar to see the drop rate in the preview; cards and library
   covers show a small **"▼3%"** chip when a drops server is set.
+- With a drops server, the label says what it compares against ("low for ongoing manhwa"); tap it for the
+  numbers behind it.
+- **"Gone quiet" tags** mark ongoing and hiatus series that haven't had a chapter in a while: **> 3 MO**,
+  **> 6 MO**, **> 1 YR**, or **LATE** when one is overdue for its usual release pace. They show on the series
+  page and library covers, and with a drops server also on Discover, For You and Similar cards.
 - **Optional:** if you run a drops server on your home network, enter its address in **Settings > Advanced >
   Drop map server**. It is used on Wi-Fi only and stays on your device (never in backups). Without one you
   still get the drop rate from AniList.
