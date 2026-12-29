@@ -40,6 +40,7 @@ comments, and one-shot bulk tracking.
   - [Reliable backups](#reliable-backups)
   - [Choose your app icon](#choose-your-app-icon)
 - [Feedback and requests](#feedback-and-requests)
+- [Data credits](#data-credits)
 - [Built on Mihon](#built-on-mihon)
 - [License](#license)
 - [Disclaimer](#disclaimer)
@@ -72,10 +73,10 @@ Your library, reading progress, categories, and tracking all come with you.
 ## Highlights
 
 - **Webtoon auto-scroll extras** on top of Mihon's auto scroll: **Smart auto-scroll** that speeds through the empty gaps between panels, two-finger tap to start or stop, volume-key speed, and a pause whenever you touch the page.
-- **Similar titles**: multi-source recommendations from AniList, MyAnimeList, MangaUpdates, MangaDex, and Comick, merged into one list that floats up the titles several sources agree on — with rich filters, an in-place preview, and "load more" to keep going.
+- **Similar titles**: multi-source recommendations from AniList, MyAnimeList, MangaUpdates, MangaDex, and Comick, merged into one list that floats up the titles several sources agree on — with rich filters, an in-place preview, and "load more" to keep going. The Type filter now has **English original**, for comics first written in English.
 - **Discover**: browse by tag combinations (include *and* exclude), now across AniList **and MangaBaka's much larger tag list**, so niche mixes like *System + Murim* manhwa find results; related tags are grouped into one chip. Long-press any card for a preview with **Comments and Reviews**.
 - **Keeps working when AniList is down**: Discover, Similar and For You switch to Comick and MangaBaka on their own, with one quiet note, and switch back when AniList returns.
-- **For You**: a personalized feed built from your library's taste, led by **Best matches** for everything on your AniList ("Because you read …"), with a weekly rotation that reopens instantly.
+- **For You**: a personalized feed built from your library's taste, led by **Best matches** for everything on your AniList ("Because you read …"), with a weekly rotation that reopens instantly, and an **English originals** row picked by your top tags and genres.
 - **Drop rate**: see how many readers dropped a title before you start it, on the series page and in previews; with your own drops server, also roughly where they quit (your chapter marked) and a small "▼3%" chip on cards.
 - **"Gone quiet" tags**: ongoing series that haven't had a chapter in a while say so on the cover ("> 3 MO", "> 6 MO", "> 1 YR", or "LATE" when overdue for their usual pace).
 - **Reader comments**: read the discussion for a title from WEBTOON, Comick, and MangaDex, with a tab per source and a chapter picker to jump anywhere.
@@ -138,6 +139,14 @@ names the sources it came from so you can see the agreement at a glance.
 - Turn individual recommendation **sources on or off** from the filter sheet if one is flaky or unwanted.
 - **Scroll to the bottom to load more** — each round widens the net for deeper, less strictly similar picks.
 - **Long-press any card** to preview its synopsis and reader reviews without ever opening a source.
+- The **Type** filter (manga, manhwa, manhua) also has **English original**: comics first written in English,
+  which MangaBaka lists and AniList does not.
+- **Optional: your own Similar service.** If you run one on your home network, at the same address as the drops
+  server (**Settings > Advanced > Drop map server**), Similar asks it first: stories that share the title's
+  themes, a line on each card saying why it is there, and theme chips to narrow the list (data from MangaBaka).
+  It is used on Wi-Fi only, at a private address, and only a tracker id or the title is sent. The service is
+  not part of the app and none is hosted for you. Without one, or when it can't be reached, Similar uses the
+  five public sources above, which now also find far more titles by tag.
 
 ### Discover (browse by AniList tags)
 
@@ -159,6 +168,8 @@ of story you want.
   (from Comick, MangaDex or WEBTOON, starting at chapter 1) or **Reviews** tab.
 - With an AniList login, titles already on your list are hidden (Planned ones stay, with a badge; both are
   switchable in Filters).
+- The **Type** filter has **English original** too. AniList has no such type, so with only that type ticked,
+  results come from MangaBaka tags; AniList tags alone find nothing.
 - A short walkthrough shows the gestures the first time; replay it from the menu (**Show tips again**).
 - If AniList is down, Discover fills from Comick (same order and filters) and tag chips run on MangaBaka; a chip with
   no MangaBaka equivalent shows as unavailable. Tap the note at the top for the details or to check again.
@@ -178,6 +189,8 @@ read and track on AniList. No setup and no new screen to learn; it works from th
   the titles you read and rate highest, so it reaches beyond your usual genres.
 - With an AniList login it opens with **Best matches**: the strongest recommendations for everything on your
   list (rereads, completed and long reads count most; scores are optional), each with "Because you read …".
+- Below it, an **English originals** row: comics first written in English, from MangaBaka, picked by your top
+  tags and genres. It follows the Type filter, so it shows when no type is ticked or **English original** is.
 - The picks **rotate every week**, so the feed stays fresh, with a countdown to the next rotation. The week's
   picks are kept, so reopening For You is near-instant.
 - Tap **Refresh** (top right) any time you want a new set on demand.
@@ -204,7 +217,7 @@ hidden past your chapter so nothing gets spoiled.
   page and library covers, and with a drops server also on Discover, For You and Similar cards.
 - **Optional:** if you run a drops server on your home network, enter its address in **Settings > Advanced >
   Drop map server**. It is used on Wi-Fi only and stays on your device (never in backups). Without one you
-  still get the drop rate from AniList.
+  still get the drop rate from AniList. The same address serves the optional Similar service.
 
 ### Reader comments
 
@@ -295,6 +308,14 @@ from. Your notification accent follows your pick, so the whole app stays coordin
 This is a personal fork that grows by request. If something about Mihon annoys you, or there is a
 feature you have always wanted, **open an issue** or send it over. That is literally how the next
 feature gets picked.
+
+---
+
+## Data credits
+
+Titles, tags and covers in Similar, Discover and For You: [MangaBaka](https://mangabaka.org) and its providers,
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The app shows the same credit on the
+Similar screen and in About.
 
 ---
 
