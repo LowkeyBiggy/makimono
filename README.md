@@ -144,6 +144,8 @@ names the sources it came from so you can see the agreement at a glance.
 - **Optional: your own Similar service.** If you run one on your home network, at the same address as the drops
   server (**Settings > Advanced > Drop map server**), Similar asks it first: stories that share the title's
   themes, a line on each card saying why it is there, and theme chips to narrow the list (data from MangaBaka).
+  Pick **several themes at once** and stories with all of them come first, then those with fewer. The list keeps
+  loading as you scroll, less and less similar, and tells you when your filters hide a lot of it.
   It is used on Wi-Fi only, at a private address, and only a tracker id or the title is sent. The service is
   not part of the app and none is hosted for you. Without one, or when it can't be reached, Similar uses the
   five public sources above, which now also find far more titles by tag.
